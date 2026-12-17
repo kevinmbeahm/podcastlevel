@@ -1,0 +1,5 @@
+# Downloaded audio and full transcripts: large, and the podcasts' copyrighted content
+work/audio/
+work/*.log
+work/run.sh
+__pycache__/

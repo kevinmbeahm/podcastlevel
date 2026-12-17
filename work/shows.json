@@ -1,0 +1,839 @@
+{
+ "shows": [
+  {
+   "rank": 1,
+   "id": "1500839292",
+   "name": "Gooaye 股癌",
+   "artist": "謝孟恭",
+   "genres": [
+    "商業"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/gooaye-%E8%82%A1%E7%99%8C/id1500839292"
+  },
+  {
+   "rank": 2,
+   "id": "1522773953",
+   "name": "好味小姐開束縛我還你原形",
+   "artist": "好味小姐",
+   "genres": [
+    "社會與文化",
+    "喜劇"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/adf29720-e93b-4856-a09e-b73544147ec4.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%A5%BD%E5%91%B3%E5%B0%8F%E5%A7%90%E9%96%8B%E6%9D%9F%E7%B8%9B%E6%88%91%E9%82%84%E4%BD%A0%E5%8E%9F%E5%BD%A2/id1522773953"
+  },
+  {
+   "rank": 4,
+   "id": "1590806478",
+   "name": "兆華與股惑仔",
+   "artist": "李兆華",
+   "genres": [
+    "投資",
+    "商業"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/91be014b-9f55-4bf3-a910-b232eda82d11.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%85%86%E8%8F%AF%E8%88%87%E8%82%A1%E6%83%91%E4%BB%94/id1590806478"
+  },
+  {
+   "rank": 5,
+   "id": "1488295306",
+   "name": "游庭皓的財經皓角",
+   "artist": "游庭皓的財經皓角",
+   "genres": [
+    "商業"
+   ],
+   "feed": "https://feeds.soundcloud.com/users/soundcloud:users:735679489/sounds.rss",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%B8%B8%E5%BA%AD%E7%9A%93%E7%9A%84%E8%B2%A1%E7%B6%93%E7%9A%93%E8%A7%92/id1488295306"
+  },
+  {
+   "rank": 7,
+   "id": "1477164549",
+   "name": "呱吉",
+   "artist": "呱吉",
+   "genres": [
+    "社會與文化",
+    "喜劇"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/ecd31076-d12d-46dc-ba11-32d24b41cca5.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%91%B1%E5%90%89/id1477164549"
+  },
+  {
+   "rank": 8,
+   "id": "1106847606",
+   "name": "百靈果 News",
+   "artist": "Bailingguo News",
+   "genres": [
+    "喜劇",
+    "新聞"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/cmjaz594i0000hdvpdpnd4fw8",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%99%BE%E9%9D%88%E6%9E%9C-news/id1106847606"
+  },
+  {
+   "rank": 9,
+   "id": "1510554676",
+   "name": "台灣通勤第一品牌",
+   "artist": "台灣通勤第一品牌",
+   "genres": [
+    "社會與文化"
+   ],
+   "feed": "https://anchor.fm/s/1ea77470/podcast/rss",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%8F%B0%E7%81%A3%E9%80%9A%E5%8B%A4%E7%AC%AC%E4%B8%80%E5%93%81%E7%89%8C/id1510554676"
+  },
+  {
+   "rank": 10,
+   "id": "1605731163",
+   "name": "博音",
+   "artist": "曾博恩",
+   "genres": [
+    "喜劇"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckyjmnkp0166d0830od1kznfj",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%8D%9A%E9%9F%B3/id1605731163"
+  },
+  {
+   "rank": 11,
+   "id": "1580238479",
+   "name": "愚樂百昏百",
+   "artist": "歐娜＆紫砂小貓熊",
+   "genres": [
+    "社會與文化"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/9244c32a-f1ea-489b-80a0-af287d5ccb13.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%84%9A%E6%A8%82%E7%99%BE%E6%98%8F%E7%99%BE/id1580238479"
+  },
+  {
+   "rank": 12,
+   "id": "1536242998",
+   "name": "吳淡如人生實用商學院",
+   "artist": "吳淡如",
+   "genres": [
+    "商業",
+    "藝術"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/73930beb-4136-4b36-a910-39984335b7bb.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%90%B3%E6%B7%A1%E5%A6%82%E4%BA%BA%E7%94%9F%E5%AF%A6%E7%94%A8%E5%95%86%E5%AD%B8%E9%99%A2/id1536242998"
+  },
+  {
+   "rank": 13,
+   "id": "1549159896",
+   "name": "我在案發現場",
+   "artist": "ETtoday",
+   "genres": [
+    "犯罪紀實",
+    "社會與文化"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/77a014a2-7c0e-4abe-9178-8ee01a7c14f3.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%88%91%E5%9C%A8%E6%A1%88%E7%99%BC%E7%8F%BE%E5%A0%B4/id1549159896"
+  },
+  {
+   "rank": 14,
+   "id": "1531106786",
+   "name": "財經一路發",
+   "artist": "News98",
+   "genres": [
+    "商業",
+    "新聞"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckuydilxj0ys508026gxkhbp4",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%B2%A1%E7%B6%93%E4%B8%80%E8%B7%AF%E7%99%BC/id1531106786"
+  },
+  {
+   "rank": 15,
+   "id": "1486227803",
+   "name": "聽天下：天下雜誌Podcast",
+   "artist": "天下雜誌",
+   "genres": [
+    "新聞",
+    "科技"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/e0baca98-490d-4f44-83c9-32f8ec8eec45.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%81%BD%E5%A4%A9%E4%B8%8B-%E5%A4%A9%E4%B8%8B%E9%9B%9C%E8%AA%8Cpodcast/id1486227803"
+  },
+  {
+   "rank": 16,
+   "id": "1535487671",
+   "name": "瘋女人聊天室",
+   "artist": "Apple 泰辣 G蛋布丁",
+   "genres": [
+    "喜劇",
+    "宗教與精神生活"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/ea1ced16-be9e-400f-a353-03f56d06958b.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%98%8B%E5%A5%B3%E4%BA%BA%E8%81%8A%E5%A4%A9%E5%AE%A4/id1535487671"
+  },
+  {
+   "rank": 17,
+   "id": "1549521834",
+   "name": "時間的女兒：八卦歷史",
+   "artist": "Hazel",
+   "genres": [
+    "歷史",
+    "喜劇"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/8632047c-dd18-4bde-a86c-f6c44df60b16.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%99%82%E9%96%93%E7%9A%84%E5%A5%B3%E5%85%92-%E5%85%AB%E5%8D%A6%E6%AD%B7%E5%8F%B2/id1549521834"
+  },
+  {
+   "rank": 18,
+   "id": "1536374746",
+   "name": "唐陽雞酒屋",
+   "artist": "唐綺陽",
+   "genres": [
+    "人際關係",
+    "社會與文化"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckga7ibs77fgl0875bxwgl0y0",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%94%90%E9%99%BD%E9%9B%9E%E9%85%92%E5%B1%8B/id1536374746"
+  },
+  {
+   "rank": 19,
+   "id": "1560266097",
+   "name": "您好，我是宅女小紅",
+   "artist": "宅女小紅",
+   "genres": [
+    "休閒"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/cklvwv3wgej5n08041ay73jjk",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%82%A8%E5%A5%BD-%E6%88%91%E6%98%AF%E5%AE%85%E5%A5%B3%E5%B0%8F%E7%B4%85/id1560266097"
+  },
+  {
+   "rank": 21,
+   "id": "1549121203",
+   "name": "紫砂歐娜",
+   "artist": "歐娜",
+   "genres": [
+    "喜劇"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/63749886-9412-44bf-b524-c23115f66b2c.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%B4%AB%E7%A0%82%E6%AD%90%E5%A8%9C/id1549121203"
+  },
+  {
+   "rank": 22,
+   "id": "1528877811",
+   "name": "茫DAY不錄",
+   "artist": "Sky & 鴨肉",
+   "genres": [
+    "脫口秀",
+    "喜劇",
+    "社會與文化",
+    "人際關係"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckf1zpn9artij08390v9y16m7",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%8C%ABday%E4%B8%8D%E9%8C%84/id1528877811"
+  },
+  {
+   "rank": 23,
+   "id": "1800180117",
+   "name": "禎甄要chat內",
+   "artist": "胡小禎 & 李佩甄",
+   "genres": [
+    "個人日誌",
+    "社會與文化"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/dfd7b9c7-4810-4be8-b6b4-c153cd56f9ee.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%A6%8E%E7%94%84%E8%A6%81chat%E5%85%A7/id1800180117"
+  },
+  {
+   "rank": 25,
+   "id": "1519263839",
+   "name": "童話裡都是騙人的",
+   "artist": "Nana&Eddie",
+   "genres": [
+    "社會與文化"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/cklhyyd8qui910892ojj0pe92",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%AB%A5%E8%A9%B1%E8%A3%A1%E9%83%BD%E6%98%AF%E9%A8%99%E4%BA%BA%E7%9A%84/id1519263839"
+  },
+  {
+   "rank": 28,
+   "id": "1474007441",
+   "name": "馬克信箱 (Dear Marcy)",
+   "artist": "上班可以聽",
+   "genres": [
+    "個人日誌",
+    "社會與文化"
+   ],
+   "feed": "https://anchor.fm/s/98a6fac/podcast/rss",
+   "url": "https://podcasts.apple.com/tw/podcast/%E9%A6%AC%E5%85%8B%E4%BF%A1%E7%AE%B1-dear-marcy/id1474007441"
+  },
+  {
+   "rank": 29,
+   "id": "1546879892",
+   "name": "美股投資學-財女珍妮",
+   "artist": "財女Jenny",
+   "genres": [
+    "投資",
+    "商業",
+    "社會與文化"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/4a8660a0-e0d0-490b-8d46-c28219606f47.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%BE%8E%E8%82%A1%E6%8A%95%E8%B3%87%E5%AD%B8-%E8%B2%A1%E5%A5%B3%E7%8F%8D%E5%A6%AE/id1546879892"
+  },
+  {
+   "rank": 30,
+   "id": "1558410138",
+   "name": "☀️ 全球串連早安新聞｜Morning Taiwan Glocal News",
+   "artist": "浩爾&小路",
+   "genres": [
+    "每日新聞",
+    "新聞"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/cklqae6gy388f0892i2qmv851",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%85%A8%E7%90%83%E4%B8%B2%E9%80%A3%E6%97%A9%E5%AE%89%E6%96%B0%E8%81%9E-morning-taiwan-glocal-news/id1558410138"
+  },
+  {
+   "rank": 31,
+   "id": "1482463498",
+   "name": "法客電台 BY 法律白話文 Plain Law Media",
+   "artist": "法律白話文運動",
+   "genres": [
+    "新聞評論",
+    "新聞",
+    "科學",
+    "社會科學"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckudnw7fn4tqg0870axzgirva",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%B3%95%E5%AE%A2%E9%9B%BB%E5%8F%B0-by-%E6%B3%95%E5%BE%8B%E7%99%BD%E8%A9%B1%E6%96%87-plain-law-media/id1482463498"
+  },
+  {
+   "rank": 32,
+   "id": "1526048089",
+   "name": "偷聽史多利 Talking Story",
+   "artist": "康納、卡菈",
+   "genres": [
+    "嗜好",
+    "休閒"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckde8ef385npj0804bryvqbb6",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%81%B7%E8%81%BD%E5%8F%B2%E5%A4%9A%E5%88%A9-talking-story/id1526048089"
+  },
+  {
+   "rank": 33,
+   "id": "1681769031",
+   "name": "這又沒有很屌",
+   "artist": "迪拉胖",
+   "genres": [
+    "音樂訪談",
+    "音樂",
+    "藝術",
+    "食物"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/3da2c44e-888c-4bcd-90f1-bd142ec6179b.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E9%80%99%E5%8F%88%E6%B2%92%E6%9C%89%E5%BE%88%E5%B1%8C/id1681769031"
+  },
+  {
+   "rank": 34,
+   "id": "1532820533",
+   "name": "下一本讀什麼？",
+   "artist": "閱讀前哨站 瓦基",
+   "genres": [
+    "書籍",
+    "藝術",
+    "社會與文化",
+    "個人日誌"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/cl39lz2ky01co01ugaba7gr9y",
+   "url": "https://podcasts.apple.com/tw/podcast/%E4%B8%8B%E4%B8%80%E6%9C%AC%E8%AE%80%E4%BB%80%E9%BA%BC/id1532820533"
+  },
+  {
+   "rank": 35,
+   "id": "1469553043",
+   "name": "轉角國際新聞 Daily Podcast",
+   "artist": "轉角國際新聞 Daily Podcast",
+   "genres": [
+    "新聞",
+    "社會與文化"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/4f4a009b-d95b-4590-85cf-d5e050ead84e.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%BD%89%E8%A7%92%E5%9C%8B%E9%9A%9B%E6%96%B0%E8%81%9E-daily-podcast/id1469553043"
+  },
+  {
+   "rank": 37,
+   "id": "1613154587",
+   "name": "思維槓桿",
+   "artist": "米克/麥可",
+   "genres": [
+    "自我成長",
+    "教育"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/cl0gmw66r619y09463t1vf7sa",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%80%9D%E7%B6%AD%E6%A7%93%E6%A1%BF/id1613154587"
+  },
+  {
+   "rank": 38,
+   "id": "1681464862",
+   "name": "跳脫Do式圈",
+   "artist": "The DoDo Men - 嘟嘟人",
+   "genres": [
+    "社會與文化",
+    "喜劇"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/22505944-fec2-4417-b277-649ce5d3a491.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%B7%B3%E8%84%ABdo%E5%BC%8F%E5%9C%88/id1681464862"
+  },
+  {
+   "rank": 39,
+   "id": "1538723717",
+   "name": "寧夏璐66號茶坊",
+   "artist": "黃瑽寧、夏嘉璐",
+   "genres": [
+    "社會與文化",
+    "教育"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/4c4472db-610c-4add-978a-e51d0d5b2cbc.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%AF%A7%E5%A4%8F%E7%92%9066%E8%99%9F%E8%8C%B6%E5%9D%8A/id1538723717"
+  },
+  {
+   "rank": 40,
+   "id": "1636817588",
+   "name": "蔡阿嘎543",
+   "artist": "蔡阿嘎",
+   "genres": [
+    "喜劇",
+    "教育"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/60f9a882-edee-4e5c-8fd1-91814ad90fcd.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%94%A1%E9%98%BF%E5%98%8E543/id1636817588"
+  },
+  {
+   "rank": 41,
+   "id": "1452688611",
+   "name": "大人的Small Talk",
+   "artist": "大人學",
+   "genres": [
+    "教育",
+    "商業"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/6731d283-54f0-49ec-a040-e5a641c3125f.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%A4%A7%E4%BA%BA%E7%9A%84small-talk/id1452688611"
+  },
+  {
+   "rank": 42,
+   "id": "1523253391",
+   "name": "霸軒廣播電台",
+   "artist": "霸軒",
+   "genres": [
+    "即興表演",
+    "喜劇"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckchxr5qgx5pp091870hk05lx",
+   "url": "https://podcasts.apple.com/tw/podcast/%E9%9C%B8%E8%BB%92%E5%BB%A3%E6%92%AD%E9%9B%BB%E5%8F%B0/id1523253391"
+  },
+  {
+   "rank": 43,
+   "id": "1587575849",
+   "name": "這個，我不推",
+   "artist": "Yuli & 姚姚",
+   "genres": [
+    "個人日誌",
+    "社會與文化",
+    "商業",
+    "職業"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/cku12g5if13tm0994l2hhe557",
+   "url": "https://podcasts.apple.com/tw/podcast/%E9%80%99%E5%80%8B-%E6%88%91%E4%B8%8D%E6%8E%A8/id1587575849"
+  },
+  {
+   "rank": 44,
+   "id": "1590144894",
+   "name": "西北睪固酮",
+   "artist": "杰哥&炮哥",
+   "genres": [
+    "喜劇",
+    "教育"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/a0c1f649-2524-4ff2-bdbe-4bba24a02942.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%A5%BF%E5%8C%97%E7%9D%AA%E5%9B%BA%E9%85%AE/id1590144894"
+  },
+  {
+   "rank": 45,
+   "id": "1482088693",
+   "name": "婊姐必請",
+   "artist": "丹妮婊姐",
+   "genres": [
+    "喜劇"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/9ccb133d-97ce-4e06-b88f-78ce077038c7.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%A9%8A%E5%A7%90%E5%BF%85%E8%AB%8B/id1482088693"
+  },
+  {
+   "rank": 46,
+   "id": "1809749032",
+   "name": "薔栗膠",
+   "artist": "薔薔",
+   "genres": [
+    "喜劇",
+    "休閒"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/798847dd-5527-4117-ae3e-2586ed7ad634.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%96%94%E6%A0%97%E8%86%A0/id1809749032"
+  },
+  {
+   "rank": 47,
+   "id": "1500162537",
+   "name": "哇賽心理學",
+   "artist": "哇賽心理學",
+   "genres": [
+    "自我成長",
+    "教育",
+    "健康與瘦身",
+    "心理健康"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ck7t2fz77qu7g0873ln5hz5cl",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%93%87%E8%B3%BD%E5%BF%83%E7%90%86%E5%AD%B8/id1500162537"
+  },
+  {
+   "rank": 48,
+   "id": "1481974304",
+   "name": "阿善師鑑識實錄",
+   "artist": "阿善師製作團隊",
+   "genres": [
+    "犯罪紀實",
+    "教育"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/3dbafbf8-b792-4fe4-952f-34344933f2e6.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E9%98%BF%E5%96%84%E5%B8%AB%E9%91%91%E8%AD%98%E5%AF%A6%E9%8C%84/id1481974304"
+  },
+  {
+   "rank": 49,
+   "id": "1586296758",
+   "name": "今周大耳朵",
+   "artist": "今周刊Business Today",
+   "genres": [
+    "商業",
+    "教育"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/0d428b4f-0cf3-44ad-a7ce-f6b359da55b9.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E4%BB%8A%E5%91%A8%E5%A4%A7%E8%80%B3%E6%9C%B5/id1586296758"
+  },
+  {
+   "rank": 50,
+   "id": "1758761679",
+   "name": "周慕姿放心說",
+   "artist": "周慕姿",
+   "genres": [
+    "人際關係",
+    "社會與文化"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/clysov3kl04yv01yi23cwbp3g",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%91%A8%E6%85%95%E5%A7%BF%E6%94%BE%E5%BF%83%E8%AA%AA/id1758761679"
+  },
+  {
+   "rank": 51,
+   "id": "1551991652",
+   "name": "吳淡如人生不能沒故事",
+   "artist": "吳淡如",
+   "genres": [
+    "歷史",
+    "教育"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/053ddecd-fce2-44f0-89e0-dd89c3433449.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%90%B3%E6%B7%A1%E5%A6%82%E4%BA%BA%E7%94%9F%E4%B8%8D%E8%83%BD%E6%B2%92%E6%95%85%E4%BA%8B/id1551991652"
+  },
+  {
+   "rank": 52,
+   "id": "1533645986",
+   "name": "下班經濟學",
+   "artist": "風傳媒",
+   "genres": [
+    "商業",
+    "科技"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/208dfd5b-d11b-4236-ab87-d8f0bf01d7d0.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E4%B8%8B%E7%8F%AD%E7%B6%93%E6%BF%9F%E5%AD%B8/id1533645986"
+  },
+  {
+   "rank": 53,
+   "id": "1553505373",
+   "name": "關韶文關關x丘曄【負能量週記】",
+   "artist": "關韶文、丘曄",
+   "genres": [
+    "喜劇",
+    "電視與電影"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/dca6fc5c-2225-4da6-8b4f-28abd90808a4.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E9%97%9C%E9%9F%B6%E6%96%87%E9%97%9C%E9%97%9Cx%E4%B8%98%E6%9B%84-%E8%B2%A0%E8%83%BD%E9%87%8F%E9%80%B1%E8%A8%98/id1553505373"
+  },
+  {
+   "rank": 54,
+   "id": "1576087739",
+   "name": "說詭講鬼",
+   "artist": "Hans",
+   "genres": [
+    "宗教與精神生活"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/0fe1b9ca-d238-4fac-985c-69d5b4255d51.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%AA%AA%E8%A9%AD%E8%AC%9B%E9%AC%BC/id1576087739"
+  },
+  {
+   "rank": 55,
+   "id": "1547950387",
+   "name": "劉軒的How to人生學",
+   "artist": "劉軒 & 軒言文創SoundShine",
+   "genres": [
+    "自我成長",
+    "教育",
+    "社會與文化"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/17e025f5-3a87-41b5-8cff-af804ad195f3.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%8A%89%E8%BB%92%E7%9A%84how-to%E4%BA%BA%E7%94%9F%E5%AD%B8/id1547950387"
+  },
+  {
+   "rank": 56,
+   "id": "1698681776",
+   "name": "珞亦不絕 by 法律白話文 Plain Law Media",
+   "artist": "劉珞亦",
+   "genres": [
+    "個人日誌",
+    "社會與文化"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/clkc0eqs101mh01xa28vy04e7",
+   "url": "https://podcasts.apple.com/tw/podcast/%E7%8F%9E%E4%BA%A6%E4%B8%8D%E7%B5%95-by-%E6%B3%95%E5%BE%8B%E7%99%BD%E8%A9%B1%E6%96%87-plain-law-media/id1698681776"
+  },
+  {
+   "rank": 57,
+   "id": "1533782597",
+   "name": "郝聲音",
+   "artist": "Caesar 郝旭烈",
+   "genres": [
+    "教育"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckfnpunqe136d08003p6lzdmn",
+   "url": "https://podcasts.apple.com/tw/podcast/%E9%83%9D%E8%81%B2%E9%9F%B3/id1533782597"
+  }
+ ],
+ "skipped": [
+  {
+   "rank": 3,
+   "id": "1559480667",
+   "name": "豬探長推理故事集",
+   "artist": "如果兒童劇團",
+   "genres": [
+    "兒童故事",
+    "兒童與家庭"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/cklw2tvilfnda0804tdm3oxho",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%B1%AC%E6%8E%A2%E9%95%B7%E6%8E%A8%E7%90%86%E6%95%85%E4%BA%8B%E9%9B%86/id1559480667",
+   "skip": "genre: 兒童故事, 兒童與家庭"
+  },
+  {
+   "rank": 6,
+   "id": "1535319502",
+   "name": "從前從前",
+   "artist": "童話阿姨",
+   "genres": [
+    "兒童故事",
+    "兒童與家庭"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckg2mhkljssl708756xu1zvcy",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%BE%9E%E5%89%8D%E5%BE%9E%E5%89%8D/id1535319502",
+   "skip": "genre: 兒童故事, 兒童與家庭"
+  },
+  {
+   "rank": 20,
+   "id": "1530827619",
+   "name": "一起說故事",
+   "artist": "一起說故事",
+   "genres": [
+    "兒童故事",
+    "兒童與家庭"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckesn2sbvx5060839umop16go",
+   "url": "https://podcasts.apple.com/tw/podcast/%E4%B8%80%E8%B5%B7%E8%AA%AA%E6%95%85%E4%BA%8B/id1530827619",
+   "skip": "genre: 兒童故事, 兒童與家庭"
+  },
+  {
+   "rank": 24,
+   "id": "1525687063",
+   "name": "水獺媽媽巧巧話｜聽巧慧說故事學台語！",
+   "artist": "蘇巧慧",
+   "genres": [
+    "兒童故事",
+    "兒童與家庭"
+   ],
+   "feed": "https://anchor.fm/s/2e916170/podcast/rss",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%B0%B4%E7%8D%BA%E5%AA%BD%E5%AA%BD%E5%B7%A7%E5%B7%A7%E8%A9%B1-%E8%81%BD%E5%B7%A7%E6%85%A7%E8%AA%AA%E6%95%85%E4%BA%8B%E5%AD%B8%E5%8F%B0%E8%AA%9E/id1525687063",
+   "skip": "genre: 兒童故事, 兒童與家庭"
+  },
+  {
+   "rank": 26,
+   "id": "1532755821",
+   "name": "我們家的睡前故事",
+   "artist": "我們家的睡前故事",
+   "genres": [
+    "兒童故事",
+    "兒童與家庭"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckf0ooexigq7u0839rk1lfd6k",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%88%91%E5%80%91%E5%AE%B6%E7%9A%84%E7%9D%A1%E5%89%8D%E6%95%85%E4%BA%8B/id1532755821",
+   "skip": "genre: 兒童故事, 兒童與家庭"
+  },
+  {
+   "rank": 27,
+   "id": "1565512053",
+   "name": "佳佳老師說故事",
+   "artist": "佳佳老師",
+   "genres": [
+    "兒童故事",
+    "兒童與家庭"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckr33bhnbbued0859cydc9e7v",
+   "url": "https://podcasts.apple.com/tw/podcast/%E4%BD%B3%E4%BD%B3%E8%80%81%E5%B8%AB%E8%AA%AA%E6%95%85%E4%BA%8B/id1565512053",
+   "skip": "genre: 兒童故事, 兒童與家庭"
+  },
+  {
+   "rank": 36,
+   "id": "1669389484",
+   "name": "強哥為你說故事",
+   "artist": "如果兒童劇團",
+   "genres": [
+    "兒童故事",
+    "兒童與家庭"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/cld0588if003s01v77vwe7tl3",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%BC%B7%E5%93%A5%E7%82%BA%E4%BD%A0%E8%AA%AA%E6%95%85%E4%BA%8B/id1669389484",
+   "skip": "genre: 兒童故事, 兒童與家庭"
+  },
+  {
+   "rank": 65,
+   "id": "135067274",
+   "name": "Global News Podcast",
+   "artist": "BBC World Service",
+   "genres": [
+    "每日新聞",
+    "新聞"
+   ],
+   "feed": "https://podcasts.files.bbci.co.uk/p02nq0gn.rss",
+   "url": "https://podcasts.apple.com/tw/podcast/global-news-podcast/id135067274",
+   "skip": "no Chinese in title (likely not a Mandarin show)"
+  },
+  {
+   "rank": 68,
+   "id": "1442509198",
+   "name": "通勤學英語 15Mins Today",
+   "artist": "fifteenmins",
+   "genres": [
+    "語言學習",
+    "教育",
+    "新聞",
+    "每日新聞"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/cl81kivnk00dn01wffhwxdg2s",
+   "url": "https://podcasts.apple.com/tw/podcast/%E9%80%9A%E5%8B%A4%E5%AD%B8%E8%8B%B1%E8%AA%9E-15mins-today/id1442509198",
+   "skip": "genre: 語言學習"
+  },
+  {
+   "rank": 69,
+   "id": "1525978220",
+   "name": "GK爸爸原創故事繪本",
+   "artist": "GK爸爸說故事",
+   "genres": [
+    "兒童教育",
+    "兒童與家庭",
+    "兒童故事"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/cke9o73prwmij0839gmffmzhj",
+   "url": "https://podcasts.apple.com/tw/podcast/gk%E7%88%B8%E7%88%B8%E5%8E%9F%E5%89%B5%E6%95%85%E4%BA%8B%E7%B9%AA%E6%9C%AC/id1525978220",
+   "skip": "genre: 兒童故事, 兒童教育, 兒童與家庭"
+  },
+  {
+   "rank": 74,
+   "id": "1568968814",
+   "name": "聽說有故事",
+   "artist": "叮噹媽咪",
+   "genres": [
+    "兒童故事",
+    "兒童與家庭",
+    "兒童教育"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckowglt90nips0848j1wyfvqx",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%81%BD%E8%AA%AA%E6%9C%89%E6%95%85%E4%BA%8B/id1568968814",
+   "skip": "genre: 兒童故事, 兒童教育, 兒童與家庭"
+  },
+  {
+   "rank": 76,
+   "id": "6829113918",
+   "name": "西遊記｜三寶飯講給孩子聽",
+   "artist": "三寶飯",
+   "genres": [
+    "兒童故事",
+    "兒童與家庭"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/2acd29a8-4153-4766-8c89-f388007e6e97.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E8%A5%BF%E9%81%8A%E8%A8%98-%E4%B8%89%E5%AF%B6%E9%A3%AF%E8%AC%9B%E7%B5%A6%E5%AD%A9%E5%AD%90%E8%81%BD/id6829113918",
+   "skip": "genre: 兒童故事, 兒童與家庭"
+  },
+  {
+   "rank": 83,
+   "id": "1895648687",
+   "name": "小腦袋偵探社",
+   "artist": "JOPODOSO",
+   "genres": [
+    "兒童故事",
+    "兒童與家庭",
+    "教育"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/32b7ba17-0df7-47fc-8a24-e8d9db166f2d.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%B0%8F%E8%85%A6%E8%A2%8B%E5%81%B5%E6%8E%A2%E7%A4%BE/id1895648687",
+   "skip": "genre: 兒童故事, 兒童與家庭"
+  },
+  {
+   "rank": 85,
+   "id": "751574016",
+   "name": "All Ears English Podcast",
+   "artist": "Lindsay McMahon and Michelle Kaplan",
+   "genres": [
+    "語言學習",
+    "教育",
+    "商業"
+   ],
+   "feed": "https://feeds.megaphone.fm/allearsenglish",
+   "url": "https://podcasts.apple.com/tw/podcast/all-ears-english-podcast/id751574016",
+   "skip": "genre: 語言學習"
+  },
+  {
+   "rank": 88,
+   "id": "1595559712",
+   "name": "女人心事",
+   "artist": "陶晶瑩",
+   "genres": [
+    "休閒",
+    "兒童與家庭"
+   ],
+   "feed": "https://feeds.soundon.fm/podcasts/fb852f70-6e56-4e88-9435-2717958e0c36.xml",
+   "url": "https://podcasts.apple.com/tw/podcast/%E5%A5%B3%E4%BA%BA%E5%BF%83%E4%BA%8B/id1595559712",
+   "skip": "genre: 兒童與家庭"
+  },
+  {
+   "rank": 89,
+   "id": "1516528494",
+   "name": "欖仁媽媽說故事",
+   "artist": "欖仁媽媽/ Samantha",
+   "genres": [
+    "兒童故事",
+    "兒童與家庭",
+    "教育",
+    "課程"
+   ],
+   "feed": "https://feed.firstory.me/rss/user/ckkos7dhn3ahx0876tc7nobga",
+   "url": "https://podcasts.apple.com/tw/podcast/%E6%AC%96%E4%BB%81%E5%AA%BD%E5%AA%BD%E8%AA%AA%E6%95%85%E4%BA%8B/id1516528494",
+   "skip": "genre: 兒童故事, 兒童與家庭"
+  },
+  {
+   "rank": 91,
+   "id": "1600638538",
+   "name": "鈔錢部署｜盧燕俐",
+   "artist": "華視優選",
+   "genres": [
+    "投資",
+    "商業",
+    "新聞"
+   ],
+   "feed": null,
+   "url": "https://podcasts.apple.com/tw/podcast/%E9%88%94%E9%8C%A2%E9%83%A8%E7%BD%B2-%E7%9B%A7%E7%87%95%E4%BF%90/id1600638538",
+   "skip": "no public RSS feed"
+  }
+ ]
+}
