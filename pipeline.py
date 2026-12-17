@@ -381,8 +381,18 @@ def cmd_report(a):
         f'<div class=rung><h3>{E(b)}<span>{len(groups[b])} show{"s" * (len(groups[b]) != 1)}</span></h3>'
         + "".join(f'<a class="chip s{min(int(r["level95"]), nl)}" href="#p{r["rank"]}">{E(r["name"])}</a>' for r in groups[b])
         + "</div>" for b in used)
-    def feed_html(t):
-        return f'<p class=f lang=zh-Hant><span>Show\'s own description</span>{E(t)}</p>' if t else ""
+    tpath = ROOT / "data" / "feed_translations.json"  # {rank: {"zh": feed text, "en": translation}}
+    trans = json.load(open(tpath)) if tpath.exists() else {}
+
+    def feed_html(rank):
+        zh = feeds.get(rank, "")
+        if not zh:
+            return ""
+        t = trans.get(rank, {})
+        if t.get("zh") != zh:  # feed changed since it was translated: show the Chinese only
+            return f'<div class=f><span>Show\'s own description</span><p lang=zh-Hant>{E(zh)}</p></div>'
+        return (f'<div class=f><span>Show\'s own description, translated</span><p>{E(t["en"])}</p>'
+                f'<details><summary>Original Chinese</summary><p lang=zh-Hant>{E(zh)}</p></details></div>')
 
     rows = []
     for r in res:
@@ -394,7 +404,7 @@ def cmd_report(a):
         words = "、".join(E(w_) for w_, _ in r["beyond_hsk"][:8])
         flags = "".join(f'<div class=flag>{E(f)}</div>' for f in r["flags"])
         rows.append(f"""<tr id=p{r['rank']}><td>{r['rank']}</td>
-<td><a href="{E(r['url'] or '#')}">{E(r['name'])}</a><div class=sub>{E(r['artist'])} · {E(r['genres'][0] if r['genres'] else '')}</div><p class=d>{E(desc.get(str(r['rank']), ''))}</p>{feed_html(feeds.get(str(r['rank']), ''))}{flags}</td>
+<td><a href="{E(r['url'] or '#')}">{E(r['name'])}</a><div class=sub>{E(r['artist'])} · {E(r['genres'][0] if r['genres'] else '')}</div><p class=d>{E(desc.get(str(r['rank']), ''))}</p>{feed_html(str(r['rank']))}{flags}</td>
 <td><b>{band(r['level95'], levels)}</b><div class=sub>95%: {r['level95']} · 98%: {r['level98']}</div></td>
 <td>{r['chars_per_min'] or ''}<div class=sub>{speed_label(r['chars_per_min'])}</div></td>
 <td><div class=bar>{''.join(segs)}</div></td><td class=w>{words}</td></tr>""")
@@ -433,8 +443,9 @@ tr:target{{background:light-dark(#fff3d6,#3a2f12)}}
 a{{color:inherit}}.sub{{color:var(--mute);font-size:13px}}.w{{font-size:14px;max-width:240px}}
 .flag{{color:var(--red);font-size:13px}}
 .d{{margin:6px 0 0;font-size:14px;line-height:1.45;max-width:46ch}}
-.f{{margin:8px 0 0;padding-left:10px;border-left:3px solid var(--line);font-size:14px;line-height:1.55;color:var(--mute);max-width:46ch}}
-.f span{{display:block;font-size:12px;font-weight:600}}
+.f{{margin:8px 0 0;padding-left:10px;border-left:3px solid var(--line);font-size:14px;line-height:1.5;color:var(--mute);max-width:46ch}}
+.f span{{display:block;font-size:12px;font-weight:600}}.f p{{margin:2px 0 0}}
+.f summary{{cursor:pointer;font-size:13px;margin-top:4px;padding:6px 0;min-height:32px}}.f summary:focus-visible{{outline:2px solid var(--ink)}}
 .bar{{display:flex;height:16px;width:240px;background:var(--line)}}.bar i{{display:block}}
 .l0{{background:#1a9850}}.l1{{background:#66bd63}}.l2{{background:#a6d96a}}.l3{{background:#fee08b}}.l4{{background:#fdae61}}
 .l5{{background:#f46d43}}.l6{{background:#d73027}}.l7{{background:#67000d}}
@@ -445,7 +456,7 @@ a{{color:inherit}}.sub{{color:var(--mute);font-size:13px}}.w{{font-size:14px;max
 <p class=lead>Two 6-minute samples from each show's latest episodes were transcribed and matched word by word to the 2025 HSK lists. A show's level is the one whose vocabulary covers 95% of the words you hear. Language-teaching and children's shows are left out, so this is native conversation.</p>
 <div class=ladder>{ladder}</div>
 <h2>Every show, easiest first</h2>
-<p class=lead>Each English description sums up what was said in the two sampled episodes, so it reflects those episodes rather than the whole show. Below it, in grey, is the show's own description from its podcast feed, with contact details and links removed. The bar shows the share of words at each HSK level. The hard-word list is ready-made vocabulary to study before listening. Click a name on the ladder to jump to its row.</p>
+<p class=lead>Each English description sums up what was said in the two sampled episodes, so it reflects those episodes rather than the whole show. Below it, in grey, is the show's own description from its podcast feed, translated into English, with the original Chinese one click away. Contact details and links are removed. The bar shows the share of words at each HSK level. The hard-word list is ready-made vocabulary to study before listening. Click a name on the ladder to jump to its row.</p>
 <div class=legend>{legend}</div>
 <div class=scroll><table><tr><th>Chart #</th><th>Podcast</th><th>Suggested level</th><th>Chars/min</th><th>Words by HSK level</th><th>Most frequent words beyond HSK</th></tr>
 {''.join(rows)}</table></div>

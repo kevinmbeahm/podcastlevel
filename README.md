@@ -33,6 +33,6 @@ HSK word lists come from [drkameleon/complete-hsk-vocabulary](https://github.com
 - `report.html`, `results.csv`: results of the run of 2026-12-16 (top 50 shows on Apple Podcasts Taiwan, 2 × 6-minute samples each, Whisper `small`, beam 1).
 - `work/shows.json`: the chart used and the shows dropped, with reasons. `work/scores.json`: per-show scores.
 - `data/descriptions.json`: a short English description of each show, written from its sampled transcripts.
-- `work/feeds.json`: each show's own description from its RSS feed (`feeds` stage), with links and contact details removed; `data/feed_overrides.json` holds verbatim excerpts used where automatic cleaning fell short.
+- `work/feeds.json`: each show's own description from its RSS feed (`feeds` stage), with links and contact details removed; `data/feed_overrides.json` holds verbatim excerpts used where automatic cleaning fell short. `data/feed_translations.json` holds an English translation of each, stored with the Chinese it translates; if a feed's text changes on a later run, the report shows the Chinese until it is translated again.
 - Audio and transcripts are not committed (`work/audio/`). Re-run `fetch` and `transcribe` to recreate them.
 - `data/hsk_complete.json` is from drkameleon/complete-hsk-vocabulary (MIT licence).
