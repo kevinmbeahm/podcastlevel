@@ -3,3 +3,4 @@ work/audio/
 work/*.log
 work/run.sh
 __pycache__/
+work/replaced/

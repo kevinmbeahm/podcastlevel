@@ -157,9 +157,9 @@ def cmd_transcribe(a):
         if out.exists():
             continue
         t0 = time.time()
-        # A Traditional-Chinese prompt nudges Whisper to write Traditional with punctuation, as Taiwan does.
-        segs, info = model.transcribe(read_wav(wav), language="zh", vad_filter=True, beam_size=a.beam,
-                                      initial_prompt="以下是台灣的中文 Podcast 節目，請用繁體中文。")
+        # No initial prompt: Whisper copied a prompt into silent or music stretches ("請用繁體中文" x24).
+        # Not conditioning each 30 s window on the last stops repetition loops from carrying over.
+        segs, info = model.transcribe(read_wav(wav), language="zh", vad_filter=True, beam_size=a.beam, condition_on_previous_text=False)
         segs = [{"start": s.start, "end": s.end, "text": s.text, "logprob": s.avg_logprob} for s in segs]
         json.dump({"language_prob": info.language_probability, "segments": segs},
                   open(out, "w"), ensure_ascii=False)
@@ -326,6 +326,8 @@ def cmd_report(a):
                         r["chars_per_min"], speed_label(r["chars_per_min"]), round(100 * (1 - r["coverage"][-2]), 1),
                         r["tokens"], "; ".join(r["flags"]), " ".join(w_ for w_, _ in r["beyond_hsk"][:10]), r["url"]])
     E = html.escape
+    dpath = ROOT / "data" / "descriptions.json"  # hand-written from the sampled transcripts
+    desc = json.load(open(dpath)) if dpath.exists() else {}
     bands = [f"HSK {l}" for l in levels] + [f"Beyond HSK {levels[-1]}"]
     groups = {b: [r for r in res if band(r["level95"], levels) == b] for b in bands}
     used = [b for b in bands if groups[b]]
@@ -347,7 +349,7 @@ def cmd_report(a):
         words = "、".join(E(w_) for w_, _ in r["beyond_hsk"][:8])
         flags = "".join(f'<div class=flag>{E(f)}</div>' for f in r["flags"])
         rows.append(f"""<tr id=p{r['rank']}><td>{r['rank']}</td>
-<td><a href="{E(r['url'] or '#')}">{E(r['name'])}</a><div class=sub>{E(r['artist'])} · {E(r['genres'][0] if r['genres'] else '')}</div>{flags}</td>
+<td><a href="{E(r['url'] or '#')}">{E(r['name'])}</a><div class=sub>{E(r['artist'])} · {E(r['genres'][0] if r['genres'] else '')}</div><p class=d>{E(desc.get(str(r['rank']), ''))}</p>{flags}</td>
 <td><b>{band(r['level95'], levels)}</b><div class=sub>95%: {r['level95']} · 98%: {r['level98']}</div></td>
 <td>{r['chars_per_min'] or ''}<div class=sub>{speed_label(r['chars_per_min'])}</div></td>
 <td><div class=bar>{''.join(segs)}</div></td><td class=w>{words}</td></tr>""")
@@ -385,6 +387,7 @@ td:first-child,td:nth-child(4){{font-variant-numeric:tabular-nums}}
 tr:target{{background:light-dark(#fff3d6,#3a2f12)}}
 a{{color:inherit}}.sub{{color:var(--mute);font-size:13px}}.w{{font-size:14px;max-width:240px}}
 .flag{{color:var(--red);font-size:13px}}
+.d{{margin:6px 0 0;font-size:14px;line-height:1.45;max-width:46ch}}
 .bar{{display:flex;height:16px;width:240px;background:var(--line)}}.bar i{{display:block}}
 .l0{{background:#1a9850}}.l1{{background:#66bd63}}.l2{{background:#a6d96a}}.l3{{background:#fee08b}}.l4{{background:#fdae61}}
 .l5{{background:#f46d43}}.l6{{background:#d73027}}.l7{{background:#67000d}}
@@ -395,7 +398,7 @@ a{{color:inherit}}.sub{{color:var(--mute);font-size:13px}}.w{{font-size:14px;max
 <p class=lead>Two 6-minute samples from each show's latest episodes were transcribed and matched word by word to the 2025 HSK lists. A show's level is the one whose vocabulary covers 95% of the words you hear. Language-teaching and children's shows are left out, so this is native conversation.</p>
 <div class=ladder>{ladder}</div>
 <h2>Every show, easiest first</h2>
-<p class=lead>The bar shows the share of words at each HSK level. The hard-word list is ready-made vocabulary to study before listening. Click a name on the ladder to jump to its row.</p>
+<p class=lead>Each description sums up what was said in the two sampled episodes, so it reflects those episodes rather than the whole show. The bar shows the share of words at each HSK level. The hard-word list is ready-made vocabulary to study before listening. Click a name on the ladder to jump to its row.</p>
 <div class=legend>{legend}</div>
 <div class=scroll><table><tr><th>Chart #</th><th>Podcast</th><th>Suggested level</th><th>Chars/min</th><th>Words by HSK level</th><th>Most frequent words beyond HSK</th></tr>
 {''.join(rows)}</table></div>
