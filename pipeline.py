@@ -141,6 +141,46 @@ def cmd_fetch(a):
         print(f"#{s['rank']} {s['name']}: {done} sample(s)")
 
 
+# ---------------------------------------------------------------- feeds
+CONTACT = r"合作|信箱|邀約|聯絡|聯繫|投稿|抖內|贊助|訂閱|追蹤|搜尋|收聽|平台|網站|鏈接|連結|索引|粉絲專頁|經紀|統編|電話|Tel|Mail|LINE|Phone|" \
+          r"Inst\w*|IG|Facebook|FB|YouTube|YT|Spotify|Apple|KKBOX|Telegram|TikTok|Discord|Hosting|Powered by|Firstory|SoundOn"
+CONTACT_RE = re.compile(CONTACT, re.I)
+
+
+def clean_feed_text(t, limit=160):
+    """A feed's description, minus links, contact details, hosting credits and social-media plugs."""
+    import html as h
+    t = re.sub(r"<[^>]+>", " ", h.unescape(t or "")).replace("\u2800", " ")
+    t = re.sub(r"https?://\S+|\S*@\S+|\+?886[\d-]{8,}|\b0\d[\d-]{7,}\b", " ", t)  # links, emails, handles, phones
+    t = re.sub(rf"(?:{CONTACT})[^｜|:：\n]{{0,12}}[｜|:：]\s*[\w.\-]+", " ", t, flags=re.I)  # "IG｜handle", "統編：123"
+    # Split into sentences and fragments; drop only the ones that are about contact or platforms.
+    parts = re.split(r"\s{2,}|[|｜\n]|(?<=[。！？!?])|\s(?=[#◆🔎📣✉️📧🌐➡🔗♦])", t)
+    keep = []
+    for p in parts:
+        p = p.strip(" -—–·•▫️◆⧉≡🔎📣🎙️✉️📧🌐📝📙🔔➡➠👉🔗♦︎*（(")
+        if p and not CONTACT_RE.search(p) and not p.startswith("#") and re.search(r"[\u4e00-\u9fffA-Za-z]", p):
+            keep.append(p)
+    out = re.sub(r"\s+", " ", " ".join(keep)).strip()
+    out = re.sub(r"\s+([。！？，、])", r"\1", out)
+    out = re.sub(r"([。！？；])\s+(?=[\u4e00-\u9fff【《「])", r"\1", out).rstrip(" 或")  # undo split spacing
+    return out if len(out) <= limit else out[:limit].rstrip("，、 ") + "…"
+
+
+def cmd_feeds(a):
+    import feedparser
+    out = {}
+    for s in load_shows():
+        raw = subprocess.run(["curl", "-sSL", "--max-time", "60", "-A", "Mozilla/5.0", s["feed"]], capture_output=True).stdout
+        f = feedparser.parse(raw).feed
+        out[str(s["rank"])] = clean_feed_text(f.get("summary") or f.get("subtitle") or "")
+    # Hand-picked verbatim excerpts where cleaning left fragments or dropped the description.
+    opath = ROOT / "data" / "feed_overrides.json"
+    if opath.exists():
+        out.update({k: v for k, v in json.load(open(opath)).items() if k in out})
+    json.dump(out, open(WORK / "feeds.json", "w"), ensure_ascii=False, indent=1)
+    print(f"{len(out)} feed descriptions -> work/feeds.json")
+
+
 # ---------------------------------------------------------------- transcribe
 def read_wav(path):
     """16 kHz mono 16-bit WAV -> float32 array (avoids faster-whisper's PyAV decoder)."""
@@ -328,6 +368,8 @@ def cmd_report(a):
     E = html.escape
     dpath = ROOT / "data" / "descriptions.json"  # hand-written from the sampled transcripts
     desc = json.load(open(dpath)) if dpath.exists() else {}
+    fpath = WORK / "feeds.json"  # the show's own description, from its RSS feed
+    feeds = json.load(open(fpath)) if fpath.exists() else {}
     bands = [f"HSK {l}" for l in levels] + [f"Beyond HSK {levels[-1]}"]
     groups = {b: [r for r in res if band(r["level95"], levels) == b] for b in bands}
     used = [b for b in bands if groups[b]]
@@ -339,6 +381,9 @@ def cmd_report(a):
         f'<div class=rung><h3>{E(b)}<span>{len(groups[b])} show{"s" * (len(groups[b]) != 1)}</span></h3>'
         + "".join(f'<a class="chip s{min(int(r["level95"]), nl)}" href="#p{r["rank"]}">{E(r["name"])}</a>' for r in groups[b])
         + "</div>" for b in used)
+    def feed_html(t):
+        return f'<p class=f lang=zh-Hant><span>Show\'s own description</span>{E(t)}</p>' if t else ""
+
     rows = []
     for r in res:
         cov, prev, segs = r["coverage"], 0, []
@@ -349,7 +394,7 @@ def cmd_report(a):
         words = "、".join(E(w_) for w_, _ in r["beyond_hsk"][:8])
         flags = "".join(f'<div class=flag>{E(f)}</div>' for f in r["flags"])
         rows.append(f"""<tr id=p{r['rank']}><td>{r['rank']}</td>
-<td><a href="{E(r['url'] or '#')}">{E(r['name'])}</a><div class=sub>{E(r['artist'])} · {E(r['genres'][0] if r['genres'] else '')}</div><p class=d>{E(desc.get(str(r['rank']), ''))}</p>{flags}</td>
+<td><a href="{E(r['url'] or '#')}">{E(r['name'])}</a><div class=sub>{E(r['artist'])} · {E(r['genres'][0] if r['genres'] else '')}</div><p class=d>{E(desc.get(str(r['rank']), ''))}</p>{feed_html(feeds.get(str(r['rank']), ''))}{flags}</td>
 <td><b>{band(r['level95'], levels)}</b><div class=sub>95%: {r['level95']} · 98%: {r['level98']}</div></td>
 <td>{r['chars_per_min'] or ''}<div class=sub>{speed_label(r['chars_per_min'])}</div></td>
 <td><div class=bar>{''.join(segs)}</div></td><td class=w>{words}</td></tr>""")
@@ -388,6 +433,8 @@ tr:target{{background:light-dark(#fff3d6,#3a2f12)}}
 a{{color:inherit}}.sub{{color:var(--mute);font-size:13px}}.w{{font-size:14px;max-width:240px}}
 .flag{{color:var(--red);font-size:13px}}
 .d{{margin:6px 0 0;font-size:14px;line-height:1.45;max-width:46ch}}
+.f{{margin:8px 0 0;padding-left:10px;border-left:3px solid var(--line);font-size:14px;line-height:1.55;color:var(--mute);max-width:46ch}}
+.f span{{display:block;font-size:12px;font-weight:600}}
 .bar{{display:flex;height:16px;width:240px;background:var(--line)}}.bar i{{display:block}}
 .l0{{background:#1a9850}}.l1{{background:#66bd63}}.l2{{background:#a6d96a}}.l3{{background:#fee08b}}.l4{{background:#fdae61}}
 .l5{{background:#f46d43}}.l6{{background:#d73027}}.l7{{background:#67000d}}
@@ -398,7 +445,7 @@ a{{color:inherit}}.sub{{color:var(--mute);font-size:13px}}.w{{font-size:14px;max
 <p class=lead>Two 6-minute samples from each show's latest episodes were transcribed and matched word by word to the 2025 HSK lists. A show's level is the one whose vocabulary covers 95% of the words you hear. Language-teaching and children's shows are left out, so this is native conversation.</p>
 <div class=ladder>{ladder}</div>
 <h2>Every show, easiest first</h2>
-<p class=lead>Each description sums up what was said in the two sampled episodes, so it reflects those episodes rather than the whole show. The bar shows the share of words at each HSK level. The hard-word list is ready-made vocabulary to study before listening. Click a name on the ladder to jump to its row.</p>
+<p class=lead>Each English description sums up what was said in the two sampled episodes, so it reflects those episodes rather than the whole show. Below it, in grey, is the show's own description from its podcast feed, with contact details and links removed. The bar shows the share of words at each HSK level. The hard-word list is ready-made vocabulary to study before listening. Click a name on the ladder to jump to its row.</p>
 <div class=legend>{legend}</div>
 <div class=scroll><table><tr><th>Chart #</th><th>Podcast</th><th>Suggested level</th><th>Chars/min</th><th>Words by HSK level</th><th>Most frequent words beyond HSK</th></tr>
 {''.join(rows)}</table></div>
@@ -416,7 +463,7 @@ a{{color:inherit}}.sub{{color:var(--mute);font-size:13px}}.w{{font-size:14px;max
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("stage", choices=["charts", "fetch", "transcribe", "score", "report", "all"])
+    p.add_argument("stage", choices=["charts", "fetch", "feeds", "transcribe", "score", "report", "all"])
     p.add_argument("--country", default="tw")
     p.add_argument("--top", type=int, default=50, help="conversational shows to keep")
     p.add_argument("--top-fetch", type=int, default=100, help="chart entries to read before filtering")
@@ -428,7 +475,7 @@ def main():
     p.add_argument("--scheme", choices=list(LEVELS), default="newest",
                    help="newest: HSK 3.0 2025 lists; new: HSK 3.0 2021 lists; old: HSK 2.0")
     a = p.parse_args()
-    stages = ["charts", "fetch", "transcribe", "score", "report"] if a.stage == "all" else [a.stage]
+    stages = ["charts", "fetch", "feeds", "transcribe", "score", "report"] if a.stage == "all" else [a.stage]
     for s in stages:
         globals()["cmd_" + s](a)
 
